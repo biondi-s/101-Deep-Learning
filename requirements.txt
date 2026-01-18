@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+keras
+imbalanced-learn
+opencv-python
+Pillow
+seaborn
+scikit-image
